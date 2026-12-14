@@ -1,0 +1,13 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+logs/
+.streamlit/secrets.toml
+.pytest_cache/
+.DS_Store
+
+data/raw/youtube_videos_backup.csv
